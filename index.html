@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amr Khaled — Cybersecurity Engineer</title>
+<meta name="description" content="Cybersecurity Engineer in Alexandria, Egypt. Penetration testing, vulnerability assessment, and AI-driven insider threat detection. Creator of SentinelShield.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1a2a;--panel:#142437;--line:#26394f;--text:#e9eff6;--mute:#9db0c4;--amber:#f3b94d;--red:#ff6b5e;--ok:#5ad1a0;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.nav{position:sticky;top:0;background:rgba(13,26,42,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.nav b{font:700 18px "Bricolage Grotesque",sans-serif}
+.nav nav{display:flex;gap:22px;font-size:15px;color:var(--mute)}
+.nav nav a{text-decoration:none}.nav nav a:hover{color:var(--amber)}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+.hero{padding:84px 0 72px;display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,68px);font-weight:800;letter-spacing:-.02em}
+.hero .role{color:var(--amber);font:500 20px "Bricolage Grotesque",sans-serif;margin:14px 0 18px}
+.hero p{color:var(--mute);max-width:46ch}
+.btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:500;border:1px solid var(--line)}
+.btn.main{background:var(--amber);color:#1a1405;border-color:var(--amber)}
+.btn:hover{border-color:var(--amber)}
+.log{background:#09131f;border:1px solid var(--line);border-radius:8px;font:13px/1.9 "IBM Plex Mono",monospace;overflow:hidden}
+.log .bar{display:flex;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line);color:var(--mute)}
+.log ul{list-style:none;padding:10px 14px;min-height:250px}
+.log li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mute)}
+.log li.flag{color:var(--red)}
+.log li.flag::after{content:"  ALERT";font-weight:700}
+.log .foot{padding:10px 14px;border-top:1px solid var(--line);color:var(--ok)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px;letter-spacing:-.01em}
+.lead{color:var(--mute);max-width:60ch;margin-bottom:36px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:8px;margin:28px 0}
+.stats div{padding:22px;border-right:1px solid var(--line)}.stats div:last-child{border:0}
+.stats strong{display:block;font:800 38px "Bricolage Grotesque",sans-serif;color:var(--amber)}
+.stats span{color:var(--mute);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;list-style:none;padding:0}
+.tags li{font:13px "IBM Plex Mono",monospace;border:1px solid var(--line);padding:4px 10px;border-radius:4px;color:var(--mute)}
+.two{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:26px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p,.card li{color:var(--mute);font-size:16px}
+.card ul{padding-left:18px}
+.card a.link{display:inline-block;margin-top:14px;color:var(--amber)}
+.job{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border:0}
+.job small{color:var(--mute)}
+.job h3{font-size:20px;margin-bottom:6px}
+.job ul{padding-left:18px;color:var(--mute);font-size:16px}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 40px}
+.skills h3{font-size:17px;margin-bottom:6px;color:var(--text)}
+.skills p{color:var(--mute);font-size:16px}
+.certs{columns:2;column-gap:40px;padding-left:18px;color:var(--mute)}
+.certs li{margin-bottom:8px;break-inside:avoid}
+footer{border-top:1px solid var(--line);padding:56px 0 40px}
+footer h2{font-size:clamp(30px,5vw,48px);margin-bottom:14px}
+footer .contact{display:flex;gap:22px;flex-wrap:wrap;margin:20px 0 40px}
+footer .contact a{color:var(--amber)}
+footer small{color:var(--mute)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:48px}.two,.skills{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:6px}.certs{columns:1}.stats{grid-template-columns:1fr}.stats div{border-right:0;border-bottom:1px solid var(--line)}.nav nav{gap:14px;font-size:14px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><b>Amr Khaled</b>
+<nav aria-label="Sections"><a href="#sentinelshield">SentinelShield</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+
+<main class="wrap">
+<div class="hero">
+ <div>
+  <h1>Amr Khaled Abd Elwahab</h1>
+  <p class="role">Cybersecurity Engineer</p>
+  <p>I break web apps to understand how they fail, then build detection systems that catch threats before they spread. Graduate of Alexandria National University, based in Alexandria, Egypt.</p>
+  <div class="btns">
+   <a class="btn main" href="#sentinelshield">See my graduation project</a>
+   <a class="btn" href="Amr_Khaled_Resume.pdf">Download CV</a>
+  </div>
+ </div>
+ <div class="log" aria-label="Animated example of insider threat detection log">
+  <div class="bar"><span>sentinelshield / live-events</span><span>user-behavior</span></div>
+  <ul id="feed"></ul>
+  <div class="foot" id="foot">Monitoring 1,000 users…</div>
+ </div>
+</div>
+
+<section id="sentinelshield">
+ <h2>SentinelShield: insider threat detection</h2>
+ <p class="lead">My graduation project, graded A. A team of six built a platform that spots employees whose behavior drifts from normal, using machine learning on user activity logs. I designed and developed the detection model and the behavioral analytics.</p>
+ <div class="stats">
+  <div><strong>92.7%</strong><span>Precision</span></div>
+  <div><strong>98.1%</strong><span>Recall</span></div>
+  <div><strong>95.3%</strong><span>F1-score</span></div>
+ </div>
+ <p class="lead" style="margin-bottom:0">An ensemble of LightGBM, XGBoost and CatBoost, evaluated on the CERT r4.2 benchmark and validated with confusion matrix analysis and feature importance. It runs as a multi-tenant SaaS platform with role-based access for different user types and real-time alerts from log analysis and UEBA.</p>
+ <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>Pandas</li><li>LightGBM</li><li>XGBoost</li><li>CatBoost</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>React</li><li>TypeScript</li></ul>
+</section>
+
+<section id="projects">
+ <h2>Other projects</h2>
+ <p class="lead">Security testing and real websites I have shipped.</p>
+ <div class="two">
+  <article class="card">
+   <h3>OWASP Juice Shop penetration test</h3>
+   <p>Full penetration test of a deliberately vulnerable web app. Found and documented SQL injection, cross-site scripting and authentication bypass, with proof-of-concept exploits and fixes for each.</p>
+   <ul class="tags"><li>Burp Suite</li><li>OWASP ZAP</li><li>Kali Linux</li></ul>
+  </article>
+  <article class="card">
+   <h3>CMC Engineering office website</h3>
+   <p>A live website I built for a civil, marine and coastal engineering office, so the office can present its services and projects online.</p>
+   <a class="link" href="https://amrkhaledcs.github.io/CMC-Engineering" target="_blank" rel="noopener">Visit the live site</a>
+  </article>
+  <article class="card">
+   <h3>Log file analysis</h3>
+   <p>Shell scripts that scan log files for suspicious patterns and security incidents.</p>
+   <ul class="tags"><li>Bash</li><li>Shell scripting</li></ul>
+  </article>
+  <article class="card">
+   <h3>Data integrity and access control</h3>
+   <p>Cryptographic algorithms, access control mechanisms, and scripts that check stored records have not been tampered with.</p>
+   <ul class="tags"><li>PHP</li><li>Python</li></ul>
+  </article>
+ </div>
+</section>
+
+<section id="experience">
+ <h2>Experience and training</h2>
+ <div class="job"><div><small>Internship</small></div><div>
+  <h3>Al Ezz Dekheila Steel Co. (EZZ Steel)</h3>
+  <ul><li>Studied enterprise security and network infrastructure, including a visit to the company data center.</li><li>Wrote and tested Python automation scripts for data management.</li><li>Worked with senior engineers on performance testing and troubleshooting.</li></ul></div></div>
+ <div class="job"><div><small>Digital Egypt Pioneers Initiative (DEPI)</small></div><div>
+  <h3>Infrastructure and Security Track</h3>
+  <ul><li>Intensive training in web application vulnerabilities and ethical hacking, organized by Sprints with Egypt's Ministry of Communications and Information Technology.</li><li>Practiced vulnerability analysis and penetration testing with industry-standard tools.</li></ul></div></div>
+ <div class="job"><div><small>Education</small></div><div>
+  <h3>B.Sc. Computer and Data Science, Cybersecurity</h3>
+  <ul><li>Alexandria National University. Graduation project graded A. GPA 3.14 / 4.0.</li></ul></div></div>
+</section>
+
+<section id="skills">
+ <h2>Skills</h2>
+ <div class="skills" style="margin-top:28px">
+  <div><h3>Security</h3><p>Penetration testing, vulnerability assessment, ethical hacking, OWASP Top 10, network security, UEBA, threat detection</p></div>
+  <div><h3>Tools</h3><p>Burp Suite, OWASP ZAP, Kali Linux, Metasploit, Wireshark, Nmap</p></div>
+  <div><h3>Programming</h3><p>Python, C++, Java, JavaScript, PHP, Bash</p></div>
+  <div><h3>Data and machine learning</h3><p>Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, SQL, Random Forest, Decision Trees, K-Means</p></div>
+  <div><h3>Platforms</h3><p>Ubuntu, Kali Linux, Windows Server, Git and GitHub, AWS</p></div>
+  <div><h3>Languages</h3><p>Arabic (native), English (very good)</p></div>
+ </div>
+ <h2 style="margin-top:56px">Certifications</h2>
+ <ul class="certs" style="margin-top:20px">
+  <li>Certified Cybersecurity Educator Professional (CCEP), Red Team Leaders</li>
+  <li>AWS Academy Graduate, Cloud Security Foundations</li>
+  <li>AWS Academy Graduate, Cloud Foundations</li>
+  <li>Infrastructure and Security Track, Sprints / MCIT (DEPI)</li>
+  <li>Business English Track, SYE English Community / MCIT (DEPI)</li>
+  <li>Internship Certificate of Completion, EZZ Steel</li>
+ </ul>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+ <h2>Looking for a cybersecurity role, or a developer for your project?</h2>
+ <p class="lead" style="margin-bottom:0">Send me a message and I will reply within a day.</p>
+ <div class="contact">
+  <a href="mailto:amrkhaledabdelwahabmansour@gmail.com">amrkhaledabdelwahabmansour@gmail.com</a>
+  <a href="https://linkedin.com/in/amr-khaled-977587266" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://github.com/AmrKhaledCS" target="_blank" rel="noopener">GitHub</a>
+ </div>
+ <small>© 2026 Amr Khaled Abd Elwahab. Alexandria, Egypt.</small>
+</div></footer>
+
+<script>
+(function(){
+ var feed=document.getElementById('feed'),foot=document.getElementById('foot');
+ var rows=[
+  ['09:02','u417','login  office-vpn','n'],['09:05','u212','file read  /finance/q3','n'],
+  ['09:11','u088','email  internal','n'],['09:14','u417','usb connect  after hours','n'],
+  ['02:31','u305','copy 4.2 GB  /hr/records','f'],['09:20','u150','login  office-vpn','n'],
+  ['09:26','u212','print  3 pages','n'],['02:44','u305','upload  personal-cloud','f'],
+  ['09:33','u088','file read  /sales/leads','n']];
+ var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function add(r){var li=document.createElement('li');li.textContent=r[0]+'  '+r[1]+'  '+r[2];if(r[3]==='f')li.className='flag';feed.appendChild(li);while(feed.children.length>8)feed.removeChild(feed.firstChild);}
+ if(reduce){rows.slice(0,8).forEach(add);foot.textContent='2 users flagged for unusual behavior';return;}
+ var i=0;
+ setInterval(function(){add(rows[i%rows.length]);var f=feed.querySelectorAll('.flag').length;foot.textContent=f?f+' user flagged for unusual behavior':'Monitoring 1,000 users…';i++;},1100);
+})();
+</script>
+</body>
+</html>
